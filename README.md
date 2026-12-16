@@ -22,7 +22,7 @@ A SQL analysis of 374,853 Kickstarter projects : which projects succeed, how suc
 ---
 
 ## About the Dataset
-- **Source**: Data is obtained from Maven Analytics [kickstarter dataset](https://mavenanalytics.io/data-playground/kickstarter-projects).
+- **Source**: Data is obtained from Maven Analytics, [kickstarter dataset](https://mavenanalytics.io/data-playground/kickstarter-projects).
 - **Size**: It consists of 374,853 rows.
 - **Time period**: 21 April 2009 to 2 january 2018.
 - **Raw table** : kickstarter_projects.
